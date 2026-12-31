@@ -27,10 +27,34 @@ MALE_PLATES = [
         'final/art/male/g2_glass_astrolabe_male_final.png',
     ),
     (
+        '975 YFS · GAME 4',
+        'The Choked Siphon',
+        'Lord-Guard Thalor · Krax-Voss (Pureblood Scale-Kin) · Master Lorenzo',
+        'final/art/male/g4_choked_siphon_male_final.png',
+    ),
+    (
+        '1015 YFS · GAME 7',
+        'The Southern Wall',
+        'Cetshwayo · Saif al-Din · Kaelen-Vorr (Syron Sentinel)',
+        'final/art/male/g7_southern_wall_male_final.png',
+    ),
+    (
+        '1072 YFS · GAME 9',
+        'The Storm From Below',
+        'Halvard Iron-Oath · Brokk Glacier-Vein (Frost-Dwarf) · Malakor (Dark-Alfar)',
+        'final/art/male/g9_storm_from_below_male_final.png',
+    ),
+    (
         '1096 YFS · GAME 10',
         'The Monsoon Archipelago',
         'Captain Arulmozhi · Hakim Rashid · Roderick',
         'final/art/male/g10_monsoon_male_final.png',
+    ),
+    (
+        '1112 YFS · GAME 11',
+        'Beyond the Drifting Orchards',
+        'Captain Yusuf · Tezcatl (Jaguar-Order) · Chayton (Tall Pines)',
+        'final/art/male/g11_drifting_orchards_male_final.png',
     ),
     (
         '1150 YFS · GAME 12',
@@ -79,7 +103,7 @@ def font(name: str, size: int):
 
 def main():
     n = len(MALE_PLATES)
-    cols = 2 if n <= 4 else (3 if n <= 9 else 4)
+    cols = 2 if n <= 4 else (4 if n in (8, 12, 16) or n >= 10 else 3)
     rows = math.ceil(n / cols)
 
     canvas_w = MARGIN * 2 + cols * CARD_W + (cols - 1) * GAP_X

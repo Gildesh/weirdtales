@@ -33,12 +33,16 @@ All 19 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean 
 - `final/The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v2.jpg` — Archived `v2` Master Sheet (Terracotta-Amber Azrac alternate)
 - `final/oecumene_all_19_master_sheet.png` — Archived `v1` lossless PNG Master Sheet (pre-surgical pass)
 
-**Male Trio Lineups — Batch 1 (`final/art/male/`):**
-- `final/art/male/g2_glass_astrolabe_male_final.png` — Game 2 *The Glass Astrolabe* (942 YFS — Reinhart, Tariq ibn-Qamar, Nikephoros)
+**Male Trio Lineups — Batches 1–2 (`final/art/male/` — 8 Plates):**
 - `final/art/male/g1_salt_bleed_male_final.png` — Game 1 *The Salt & The Bleed* (942 YFS — Brother Odo, Maelgwyn ap-Carrow, Warden-Serjeant Dietrich)
+- `final/art/male/g2_glass_astrolabe_male_final.png` — Game 2 *The Glass Astrolabe* (942 YFS — Reinhart, Tariq ibn-Qamar, Nikephoros)
+- `final/art/male/g4_choked_siphon_male_final.png` — Game 4 *The Choked Siphon* (975 YFS — Lord-Guard Thalor, Krax-Voss (Pureblood Scale-Kin), Master Lorenzo)
+- `final/art/male/g7_southern_wall_male_final.png` — Game 7 *The Southern Wall* (1015 YFS — Cetshwayo, Saif al-Din, Kaelen-Vorr (Syron Sentinel))
+- `final/art/male/g9_storm_from_below_male_final.png` — Game 9 *The Storm From Below* (1072 YFS — Halvard Iron-Oath, Brokk Glacier-Vein (Frost-Dwarf), Malakor (Dark-Alfar))
 - `final/art/male/g10_monsoon_male_final.png` — Game 10 *The Monsoon Archipelago* (1096 YFS — Captain Arulmozhi, Hakim Rashid, Roderick)
+- `final/art/male/g11_drifting_orchards_male_final.png` — Game 11 *Beyond the Drifting Orchards* (1112 YFS — Captain Yusuf, Tezcatl (Jaguar-Order), Chayton)
 - `final/art/male/g12_sulphur_male_final.png` — Game 12 *The Sulphur Apocalypse* (1150 YFS — Inquisitor-Exorcist Matthieu, Asterios of the Black Labyrinth, Bahram)
-- `final/The_Oecumene_Male_Master_Sheet.jpg` — Living incremental Male Master Collage (`2708×2016 px`, rebuilt via `python scripts/build_male_collage.py` as each new Male Batch lands)
+- `final/The_Oecumene_Male_Master_Sheet.jpg` — Living incremental Male Master Collage (`5340×2016 px`, 8 plates in 4×2 grid, rebuilt via `python scripts/build_male_collage.py`)
 
 ## 2. Locked Canon Bible (`final/canon/` — mirrored from `ocumene/`)
 All 6 documents locked at **v1.7 FINAL — Mainland Bedrock Complete**:
