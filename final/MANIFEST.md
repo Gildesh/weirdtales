@@ -3,14 +3,14 @@
 This folder contains **only finalized deliverables** so there is zero ambiguity between canon/final outputs and work-in-progress tests.
 
 ## 1. Final Art Plates (`final/art/`)
-All 14 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean fitted high-cut / micro-brief bottoms and zero hanging straps, drapes, or skirts (prior versions preserved in `archive/images/2026-12-31/`):
+All 19 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean fitted high-cut / micro-brief bottoms and zero hanging straps, drapes, or skirts (prior versions preserved in `archive/images/2026-12-31/`):
 
-**Desert Trio:**
+**Desert Trio (3 Plates):**
 - `final/art/oecumene_trio_final.png` — Desert Trio lineup (Varya, Nefer-Sira, Vaelith)
 - `final/art/oecumene_camp_final.png` — Desert Trio evening campfire candid
 - `final/art/oecumene_panther_final.png` — Desert Trio daylight panther-sphinx ruins
 
-**Franchise Heroine Lineups (11 Games):**
+**Franchise Heroine Lineups (16 Games — 942 YFS to 1242 YFS):**
 - `final/art/salt_bleed_trio_final.png` — *The Salt & The Bleed* (942 YFS, Game 1 — Rhiannon, Giovanna, Aelwen)
 - `final/art/abbey_blinded_lens_trio_final.png` — *The Abbey of the Blinded Lens* (950 YFS, Game 3 — Irini, Milena, Zora)
 - `final/art/choked_siphon_trio_final.png` — *The Choked Siphon* (975 YFS, Game 4 — Lady Calanthe, Nerissa, Caterina)
@@ -21,7 +21,12 @@ All 14 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean 
 - `final/art/storm_from_below_trio_final.png` — *The Storm From Below* (1072 YFS, Game 9 — Astrid, Sylva, Skadi)
 - `final/art/monsoon_trio_final.png` — *The Monsoon Archipelago* (1096 YFS, Game 10 — Meenakshi, Vyaghra, Beatriz)
 - `final/art/drifting_orchards_trio_final.png` — *Beyond the Drifting Orchards* (1112 YFS, Game 11 — Solange, Citlali, Kiona)
-- `final/art/sulphur_trio_final.png` — *The Sulphur Apocalypse* (1150 YFS — Ignatia, Countess Ilona, Chiara)
+- `final/art/sulphur_trio_final.png` — *The Sulphur Apocalypse* (1150 YFS, Game 12 — Ignatia, Countess Ilona, Chiara)
+- `final/art/iron_truce_trio_final.png` — *The Iron Truce* (1160 YFS, Game 13 — Theodora, Mireille, Layla)
+- `final/art/crimson_tear_trio_final.png` — *Under the Crimson Tear* (1210 YFS, Game 14 — Svetlana, Kael-Rha, Pippa)
+- `final/art/seam_walkers_trio_final.png` — *The Seam-Walkers* (1222 YFS, Game 15 — Morwenna, Rivka, Vesna)
+- `final/art/red_bastion_trio_final.png` — *The Red Bastion* (1232 YFS, Game 16 — Aurelia-Vex, Qamar, Malika)
+- `final/art/turning_wheel_trio_final.png` — *The Turning Wheel* (1239–1242 YFS, Game 17 Finale — Helena, High-Lady Elenwe, Ssarai)
 
 ## 2. Locked Canon Bible (`final/canon/` — mirrored from `ocumene/`)
 All 6 documents locked at **v1.7 FINAL — Mainland Bedrock Complete**:

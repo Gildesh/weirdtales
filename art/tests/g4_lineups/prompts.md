@@ -152,3 +152,15 @@ Generated in `16:9` (1280×720) with the strap-free fitted micro-brief standard,
 - `final/art/lead_road_wave_trio_final.png` (`lead_road_wave_trio_v1.png`) — Game 5 *The Lead Road Under the Wave* (986 YFS): Inés, Britta, Kassandra
 - `final/art/third_rot_tide_trio_final.png` (`third_rot_tide_trio_v1.png`) — Game 6 *The Third Rot-Tide* (1012 YFS): Sigrid, Talia, Shirin
 - `final/art/bitter_inheritance_trio_final.png` (`bitter_inheritance_trio_v1.png`) — Game 8 *The Bitter Inheritance* (1050 YFS): Maren, Veshka, Katja
+
+---
+
+## Batch 4 — Final 5 game lineups (2026-12-31)
+
+Generated in `16:9` (1280×720) with the strap-free fitted micro-brief standard, strict two-arm anatomy, organic skin, and all specified weapons/props verified (pass-1 drafts archived in `archive/images/2026-12-31/batch4_pass1/`):
+
+- `final/art/iron_truce_trio_final.png` (`iron_truce_trio_v1.png`) — Game 13 *The Iron Truce* (1160 YFS): Theodora, Mireille, Layla
+- `final/art/crimson_tear_trio_final.png` (`crimson_tear_trio_v1.png`) — Game 14 *Under the Crimson Tear* (1210 YFS): Svetlana, Kael-Rha, Pippa
+- `final/art/seam_walkers_trio_final.png` (`seam_walkers_trio_v1.png`) — Game 15 *The Seam-Walkers* (1222 YFS): Morwenna, Rivka, Vesna
+- `final/art/red_bastion_trio_final.png` (`red_bastion_trio_v1.png`) — Game 16 *The Red Bastion* (1232 YFS): Aurelia-Vex, Qamar, Malika
+- `final/art/turning_wheel_trio_final.png` (`turning_wheel_trio_v1.png`) — Game 17 *The Turning Wheel* (1239–1242 YFS Finale): Helena, High-Lady Elenwe, Ssarai
