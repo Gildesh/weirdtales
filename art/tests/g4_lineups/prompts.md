@@ -130,3 +130,14 @@ Prior versions archived to `archive/images/2026-12-31/`. All three game lineups 
 - `final/art/salt_bleed_trio_final.png` (`salt_bleed_trio_v1.png`)
 - `final/art/monsoon_trio_final.png` (`monsoon_trio_v1.png`)
 - `final/art/sulphur_trio_final.png` (`sulphur_trio_v1.png`)
+
+---
+
+## Batch 2 — 4 additional game lineups (2026-12-31)
+
+Generated in `16:9` (1280×720) with the strap-free fitted micro-brief standard, strict two-arm anatomy, organic skin, and all specified weapons/props verified (pass-1 drafts archived in `archive/images/2026-12-31/batch2_pass1/`):
+
+- `final/art/choked_siphon_trio_final.png` (`choked_siphon_trio_v1.png`) — Game 4 *The Choked Siphon* (975 YFS): Lady Calanthe, Nerissa, Caterina
+- `final/art/southern_wall_trio_final.png` (`southern_wall_trio_v1.png`) — Game 7 *The Southern Wall* (1015 YFS): Nandi, Makena, Sera-Vel
+- `final/art/storm_from_below_trio_final.png` (`storm_from_below_trio_v1.png`) — Game 9 *The Storm From Below* (1072 YFS): Astrid Snow-Vein, Sylva, Skadi
+- `final/art/drifting_orchards_trio_final.png` (`drifting_orchards_trio_v1.png`) — Game 11 *Beyond the Drifting Orchards* (1112 YFS): Solange, Citlali, Kiona
