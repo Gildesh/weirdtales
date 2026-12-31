@@ -38,6 +38,7 @@ All 19 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean 
 - `final/art/male/g1_salt_bleed_male_final.png` — Game 1 *The Salt & The Bleed* (942 YFS — Brother Odo, Maelgwyn ap-Carrow, Warden-Serjeant Dietrich)
 - `final/art/male/g10_monsoon_male_final.png` — Game 10 *The Monsoon Archipelago* (1096 YFS — Captain Arulmozhi, Hakim Rashid, Roderick)
 - `final/art/male/g12_sulphur_male_final.png` — Game 12 *The Sulphur Apocalypse* (1150 YFS — Inquisitor-Exorcist Matthieu, Asterios of the Black Labyrinth, Bahram)
+- `final/The_Oecumene_Male_Master_Sheet.jpg` — Living incremental Male Master Collage (`2708×2016 px`, rebuilt via `python scripts/build_male_collage.py` as each new Male Batch lands)
 
 ## 2. Locked Canon Bible (`final/canon/` — mirrored from `ocumene/`)
 All 6 documents locked at **v1.7 FINAL — Mainland Bedrock Complete**:

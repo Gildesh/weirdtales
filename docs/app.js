@@ -585,6 +585,18 @@ function initCollage() {
   zoomBtn.addEventListener('click', toggleZoom);
   stage.addEventListener('click', toggleZoom);
 
+  // Male incremental collage zoom toggle
+  const mStage = document.getElementById('male-collage-stage');
+  const mZoomBtn = document.getElementById('male-collage-zoom-btn');
+  if (mStage && mZoomBtn) {
+    const toggleMaleZoom = () => {
+      const z = mStage.classList.toggle('zoomed');
+      mZoomBtn.textContent = z ? 'Fit Width' : 'Zoom 100%';
+    };
+    mZoomBtn.addEventListener('click', toggleMaleZoom);
+    mStage.addEventListener('click', toggleMaleZoom);
+  }
+
   document.querySelectorAll('#collage-version-bar .filter-pill').forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('#collage-version-bar .filter-pill').forEach(b => b.classList.remove('active'));
