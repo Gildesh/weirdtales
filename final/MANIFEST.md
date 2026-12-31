@@ -26,7 +26,18 @@ All 19 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean 
 - `final/art/crimson_tear_trio_final.png` — *Under the Crimson Tear* (1210 YFS, Game 14 — Svetlana, Kael-Rha, Pippa)
 - `final/art/seam_walkers_trio_final.png` — *The Seam-Walkers* (1222 YFS, Game 15 — Morwenna, Rivka, Vesna)
 - `final/art/red_bastion_trio_final.png` — *The Red Bastion* (1232 YFS, Game 16 — Aurelia-Vex, Qamar, Malika)
-- `final/art/turning_wheel_trio_final.png` — *The Turning Wheel* (1239–1242 YFS, Game 17 Finale — Helena, High-Lady Elenwe, Ssarai)
+- `final/art/turning_wheel_trio_final.png` — *The Turning Wheel* (1239–1242 YFS, Game 17 Finale — Helena, High-Lady Elenwe, Ssarai (Scale-Kin Hybrid))
+
+**Master Sheets:**
+- `final/The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v3.jpg` — Current canonical `v3` Master Sheet (`5340×4700 px`: Sun-Gold Azrac Desert Trio + v2 surgical fixes on G8/G9/G10/G14 + 4 lore captions)
+- `final/The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v2.jpg` — Archived `v2` Master Sheet (Terracotta-Amber Azrac alternate)
+- `final/oecumene_all_19_master_sheet.png` — Archived `v1` lossless PNG Master Sheet (pre-surgical pass)
+
+**Male Trio Lineups — Batch 1 (`final/art/male/`):**
+- `final/art/male/g2_glass_astrolabe_male_final.png` — Game 2 *The Glass Astrolabe* (942 YFS — Reinhart, Tariq ibn-Qamar, Nikephoros)
+- `final/art/male/g1_salt_bleed_male_final.png` — Game 1 *The Salt & The Bleed* (942 YFS — Brother Odo, Maelgwyn ap-Carrow, Warden-Serjeant Dietrich)
+- `final/art/male/g10_monsoon_male_final.png` — Game 10 *The Monsoon Archipelago* (1096 YFS — Captain Arulmozhi, Hakim Rashid, Roderick)
+- `final/art/male/g12_sulphur_male_final.png` — Game 12 *The Sulphur Apocalypse* (1150 YFS — Inquisitor-Exorcist Matthieu, Asterios of the Black Labyrinth, Bahram)
 
 ## 2. Locked Canon Bible (`final/canon/` — mirrored from `ocumene/`)
 All 6 documents locked at **v1.7 FINAL — Mainland Bedrock Complete**:

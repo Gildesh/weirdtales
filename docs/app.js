@@ -4,38 +4,41 @@ const FINAL_PLATES = [
   {
     id: 'oecumene_trio_final',
     group: 'desert',
-    era: 'Desert Trio · v2',
+    era: 'Desert Trio · Sun-Gold',
     title: 'Desert Trio Lineup',
     subtitle: 'Varya · Nefer-Sira · Vaelith',
-    notes: 'v2 surgical final: Nefer-Sira living terracotta-amber skin + Varya extended curved Khori steppe saber.',
-    file: 'final/art/g2_desert_trio_1_v2.png',
+    notes: 'Sun-gold Azrac final (v3 canonical): strap-free fitted briefs with iconic sun-gold Nefer-Sira.',
+    file: 'final/art/oecumene_trio_final.png',
     img: 'assets/art/oecumene_trio_final.webp',
-    before: 'assets/archived_v1/oecumene_trio_final.webp',
-    beforeLabel: 'Archived v1',
+    before: 'assets/archived_v2_terracotta/oecumene_trio_final.webp',
+    finalLabel: 'Sun-Gold Final',
+    beforeLabel: 'Terracotta Alt',
   },
   {
     id: 'oecumene_camp_final',
     group: 'desert',
-    era: 'Desert Camp · v2',
+    era: 'Desert Camp · Sun-Gold',
     title: 'Evening Camp at the Panther Ruins',
     subtitle: 'Varya · Nefer-Sira · Vaelith · Ghoul',
-    notes: 'v2 surgical final: Nefer-Sira metallic glare replaced with living matte-satin terracotta-amber organic skin.',
-    file: 'final/art/g2_desert_trio_2_v2.png',
+    notes: 'Sun-gold Azrac final (v3 canonical): strap-free campfire plate with iconic sun-gold Nefer-Sira.',
+    file: 'final/art/oecumene_camp_final.png',
     img: 'assets/art/oecumene_camp_final.webp',
-    before: 'assets/archived_v1/oecumene_camp_final.webp',
-    beforeLabel: 'Archived v1',
+    before: 'assets/archived_v2_terracotta/oecumene_camp_final.webp',
+    finalLabel: 'Sun-Gold Final',
+    beforeLabel: 'Terracotta Alt',
   },
   {
     id: 'oecumene_panther_final',
     group: 'desert',
-    era: 'Panther Ruins · v2',
+    era: 'Panther Ruins · Sun-Gold',
     title: 'Panther-Sphinx Ruins Vignette',
     subtitle: 'Varya · Vaelith (sleeping) · Nefer-Sira · Ghoul',
-    notes: 'v2 surgical final: Nefer-Sira living terracotta-amber organic skin matching Plates 1 & 2.',
-    file: 'final/art/g2_desert_trio_3_v2.png',
+    notes: 'Sun-gold Azrac final (v3 canonical): strap-free panther-sphinx ruins plate with iconic sun-gold Nefer-Sira.',
+    file: 'final/art/oecumene_panther_final.png',
     img: 'assets/art/oecumene_panther_final.webp',
-    before: 'assets/archived_v1/oecumene_panther_final.webp',
-    beforeLabel: 'Archived v1',
+    before: 'assets/archived_v2_terracotta/oecumene_panther_final.webp',
+    finalLabel: 'Sun-Gold Final',
+    beforeLabel: 'Terracotta Alt',
   },
   {
     id: 'salt_bleed_trio_final',
@@ -211,42 +214,81 @@ const FINAL_PLATES = [
   },
 ];
 
+const MALE_PLATES = [
+  {
+    id: 'g2_glass_astrolabe_male_final',
+    era: '942 YFS · Game 2 Male',
+    title: 'The Glass Astrolabe — Male Trio',
+    subtitle: 'Reinhart (Werewolf Skin-Oather) · Tariq ibn-Qamar (Dune-Alfar Astrolabe-Wizard) · Nikephoros (Byzantine Arbalester)',
+    notes: 'Desert & Cinder Littoral companion lineup — bastard sword & wolf-pelt, brass armillary staff & glass prism, Byzantine lamellar & siege arbalest.',
+    file: 'final/art/male/g2_glass_astrolabe_male_final.png',
+    img: 'assets/male/g2_glass_astrolabe_male_final.webp',
+  },
+  {
+    id: 'g1_salt_bleed_male_final',
+    era: '942 YFS · Game 1 Male',
+    title: 'The Salt & The Bleed — Male Trio',
+    subtitle: 'Brother Odo (Reliquary Exorcist) · Maelgwyn ap-Carrow (Velini Filí Scout) · Warden-Serjeant Dietrich (Ash-Sworn Warden)',
+    notes: 'Western/Central European companion lineup — iron-shod oak staff & smoking brass censer, Welsh yew longbow & travel-harp, blackened cruciform greatsword.',
+    file: 'final/art/male/g1_salt_bleed_male_final.png',
+    img: 'assets/male/g1_salt_bleed_male_final.webp',
+  },
+  {
+    id: 'g10_monsoon_male_final',
+    era: '1096 YFS · Game 10 Male',
+    title: 'The Monsoon Archipelago — Male Trio',
+    subtitle: 'Captain Arulmozhi (Chola Naval Corsair) · Hakim Rashid (Qadisian Spice-Factor) · Roderick (Castaway Iron-Knight)',
+    notes: 'Chola/Tamil Seas companion lineup — wootz talwar & blackened-steel dhal buckler, watered-steel shamshir & brass spyglass, notched broadsword & slung shield.',
+    file: 'final/art/male/g10_monsoon_male_final.png',
+    img: 'assets/male/g10_monsoon_male_final.webp',
+  },
+  {
+    id: 'g12_sulphur_male_final',
+    era: '1150 YFS · Game 12 Male',
+    title: 'The Sulphur Apocalypse — Male Trio',
+    subtitle: 'Inquisitor-Exorcist Matthieu (Vallois) · Asterios of the Black Labyrinth (Vey Minotaur) · Bahram (Atash-Born Chemist)',
+    notes: 'Vey Volcanic Hell-War companion lineup — flanged iron mace & salt-dusted lead cross, towering bronze-horned Minotaur with Minoan labrys, smoking clay sulphur-bomb & furnace-hook.',
+    file: 'final/art/male/g12_sulphur_male_final.png',
+    img: 'assets/male/g12_sulphur_male_final.webp',
+  },
+];
+
 const ARCHIVED_V1_PLATES = [
   {
-    id: 'arch_v1_oecumene_trio',
-    era: 'Archived v1 · Desert Trio',
-    title: 'Desert Trio Lineup (v1)',
+    id: 'arch_v2_oecumene_trio',
+    era: 'Terracotta Alt · Desert Trio',
+    title: 'Desert Trio Lineup (Terracotta Azrac Alt)',
     subtitle: 'Varya · Nefer-Sira · Vaelith',
-    notes: 'Pre-surgical v1: prior to Nefer-Sira terracotta-amber skin shift & Varya extended saber.',
-    file: 'final/art/oecumene_trio_final.png',
-    img: 'assets/archived_v1/oecumene_trio_final.webp',
+    notes: 'v2 terracotta-amber Nefer-Sira + extended Varya saber alternate (reverted to iconic sun-gold Azrac in v3).',
+    file: 'final/art/g2_desert_trio_1_v2.png',
+    img: 'assets/archived_v2_terracotta/oecumene_trio_final.webp',
     before: 'assets/art/oecumene_trio_final.webp',
-    finalLabel: 'Archived v1',
-    beforeLabel: 'Current v2',
+    finalLabel: 'Terracotta Alt',
+    beforeLabel: 'Sun-Gold v3',
   },
   {
-    id: 'arch_v1_oecumene_camp',
-    era: 'Archived v1 · Desert Camp',
-    title: 'Evening Camp at the Panther Ruins (v1)',
+    id: 'arch_v2_oecumene_camp',
+    era: 'Terracotta Alt · Desert Camp',
+    title: 'Evening Camp at the Panther Ruins (Terracotta Alt)',
     subtitle: 'Varya · Nefer-Sira · Vaelith · Ghoul',
-    notes: 'Pre-surgical v1: prior to Nefer-Sira organic terracotta-amber skin fix.',
-    file: 'final/art/oecumene_camp_final.png',
-    img: 'assets/archived_v1/oecumene_camp_final.webp',
+    notes: 'v2 terracotta-amber Nefer-Sira alternate (reverted to iconic sun-gold Azrac in v3).',
+    file: 'final/art/g2_desert_trio_2_v2.png',
+    img: 'assets/archived_v2_terracotta/oecumene_camp_final.webp',
     before: 'assets/art/oecumene_camp_final.webp',
-    finalLabel: 'Archived v1',
-    beforeLabel: 'Current v2',
+    finalLabel: 'Terracotta Alt',
+    beforeLabel: 'Sun-Gold v3',
   },
   {
-    id: 'arch_v1_oecumene_panther',
-    era: 'Archived v1 · Panther Ruins',
-    title: 'Panther-Sphinx Ruins Vignette (v1)',
+    id: 'arch_v2_oecumene_panther',
+    era: 'Terracotta Alt · Panther Ruins',
+    title: 'Panther-Sphinx Ruins Vignette (Terracotta Alt)',
     subtitle: 'Varya · Vaelith · Nefer-Sira · Ghoul',
-    notes: 'Pre-surgical v1: prior to Nefer-Sira organic terracotta-amber skin fix.',
-    file: 'final/art/oecumene_panther_final.png',
-    img: 'assets/archived_v1/oecumene_panther_final.webp',
+    notes: 'v2 terracotta-amber Nefer-Sira alternate (reverted to iconic sun-gold Azrac in v3).',
+    file: 'final/art/g2_desert_trio_3_v2.png',
+    img: 'assets/archived_v2_terracotta/oecumene_panther_final.webp',
     before: 'assets/art/oecumene_panther_final.webp',
-    finalLabel: 'Archived v1',
-    beforeLabel: 'Current v2',
+    finalLabel: 'Terracotta Alt',
+    beforeLabel: 'Sun-Gold v3',
   },
   {
     id: 'arch_v1_bitter_inheritance',
@@ -479,6 +521,14 @@ function renderFinalArt() {
   });
 }
 
+/* ---------- Male Lineups ---------- */
+function renderMale() {
+  const gMale = document.getElementById('grid-male');
+  MALE_PLATES.forEach((p, idx) => {
+    gMale.appendChild(makeArtCard(p, MALE_PLATES, idx));
+  });
+}
+
 /* ---------- Archived Finals ---------- */
 function renderArchived() {
   const gV1 = document.getElementById('grid-archived-v1');
@@ -501,13 +551,21 @@ function initCollage() {
   const dlBtn = document.getElementById('collage-download');
 
   const COLLAGES = {
+    v3: {
+      preview: 'assets/collage/master_sheet_v3_preview.webp',
+      raw: 'assets/collage/master_sheet_v3_full.jpg',
+      dlName: 'The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v3.jpg',
+      rawLabel: 'Open Full 5340×4700 ↗',
+      dlLabel: 'Download JPG ↓',
+      caption: '5340 × 4700 px (25.1 MP) · v3 Current Master (Sun-Gold Azrac Desert Trio + G8/G9/G10/G14 fixes + 4 lore tags) · Click image to toggle zoom',
+    },
     v2: {
       preview: 'assets/collage/master_sheet_v2_preview.webp',
       raw: 'assets/collage/master_sheet_v2_full.jpg',
       dlName: 'The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v2.jpg',
-      rawLabel: 'Open Full 5340×4700 ↗',
-      dlLabel: 'Download JPG ↓',
-      caption: '5340 × 4700 px (25.1 MP) · v2 Surgical Master (all 7 surgical fixes + 4 lore tags) · Click image to toggle zoom',
+      rawLabel: 'Open v2 Full 5340×4700 ↗',
+      dlLabel: 'Download v2 JPG ↓',
+      caption: 'Archived v2 Master Sheet (Terracotta-Amber Azrac alternate + G8/G9/G10/G14 fixes + 4 lore tags)',
     },
     v1: {
       preview: 'assets/collage/master_sheet_v1_preview.webp',
@@ -515,7 +573,7 @@ function initCollage() {
       dlName: 'The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v1.webp',
       rawLabel: 'Open v1 Preview ↗',
       dlLabel: 'Download v1 ↓',
-      caption: 'Archived v1 Master Sheet (pre-surgical pass) · Switch back to v2 for the current surgical master',
+      caption: 'Archived v1 Master Sheet (pre-surgical pass) · Switch back to v3 for the current canonical master',
     },
   };
 
@@ -655,6 +713,7 @@ function initRefFilters() {
 
 /* ---------- Boot ---------- */
 renderFinalArt();
+renderMale();
 renderArchived();
 initCollage();
 fetch('data/gallery.json')
