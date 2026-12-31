@@ -4,35 +4,38 @@ const FINAL_PLATES = [
   {
     id: 'oecumene_trio_final',
     group: 'desert',
-    era: 'Desert Trio',
+    era: 'Desert Trio · v2',
     title: 'Desert Trio Lineup',
     subtitle: 'Varya · Nefer-Sira · Vaelith',
-    notes: 'Strap-free final: Varya jagged flaps & Vaelith trailing cloth removed into clean fitted high-cut briefs.',
-    file: 'final/art/oecumene_trio_final.png',
+    notes: 'v2 surgical final: Nefer-Sira living terracotta-amber skin + Varya extended curved Khori steppe saber.',
+    file: 'final/art/g2_desert_trio_1_v2.png',
     img: 'assets/art/oecumene_trio_final.webp',
-    before: 'assets/before/oecumene_trio_final.webp',
+    before: 'assets/archived_v1/oecumene_trio_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'oecumene_camp_final',
     group: 'desert',
-    era: 'Desert Camp',
+    era: 'Desert Camp · v2',
     title: 'Evening Camp at the Panther Ruins',
     subtitle: 'Varya · Nefer-Sira · Vaelith · Ghoul',
-    notes: 'Strap-free final: Varya dangling thigh strap removed; all three clean and fitted.',
-    file: 'final/art/oecumene_camp_final.png',
+    notes: 'v2 surgical final: Nefer-Sira metallic glare replaced with living matte-satin terracotta-amber organic skin.',
+    file: 'final/art/g2_desert_trio_2_v2.png',
     img: 'assets/art/oecumene_camp_final.webp',
-    before: 'assets/before/oecumene_camp_final.webp',
+    before: 'assets/archived_v1/oecumene_camp_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'oecumene_panther_final',
     group: 'desert',
-    era: 'Panther Ruins',
+    era: 'Panther Ruins · v2',
     title: 'Panther-Sphinx Ruins Vignette',
     subtitle: 'Varya · Vaelith (sleeping) · Nefer-Sira · Ghoul',
-    notes: 'Strap-free final: Nefer-Sira hanging saffron skirt replaced with a clean fitted gold V-brief.',
-    file: 'final/art/oecumene_panther_final.png',
+    notes: 'v2 surgical final: Nefer-Sira living terracotta-amber organic skin matching Plates 1 & 2.',
+    file: 'final/art/g2_desert_trio_3_v2.png',
     img: 'assets/art/oecumene_panther_final.webp',
-    before: 'assets/before/oecumene_panther_final.webp',
+    before: 'assets/archived_v1/oecumene_panther_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'salt_bleed_trio_final',
@@ -44,6 +47,7 @@ const FINAL_PLATES = [
     file: 'final/art/salt_bleed_trio_final.png',
     img: 'assets/art/salt_bleed_trio_final.webp',
     before: 'assets/before/salt_bleed_trio_final.webp',
+    beforeLabel: 'Archived Orig',
   },
   {
     id: 'abbey_blinded_lens_trio_final',
@@ -60,7 +64,7 @@ const FINAL_PLATES = [
     group: 'franchise',
     era: '975 YFS · Game 4',
     title: 'The Choked Siphon',
-    subtitle: 'Lady Calanthe (High-Alfar) · Nerissa (Pelagic Scale-Kin) · Caterina (Salvage Corsair)',
+    subtitle: 'Lady Calanthe (High-Alfar) · Nerissa (Scale-Kin Hybrid) · Caterina (Salvage Corsair)',
     notes: 'Sunken Sea & Drowned Arcalot lineup — curved saber & sea-chart, bronze sea-trident, notched cutlass & salvage-hook rope.',
     file: 'final/art/choked_siphon_trio_final.png',
     img: 'assets/art/choked_siphon_trio_final.webp',
@@ -98,33 +102,38 @@ const FINAL_PLATES = [
   {
     id: 'bitter_inheritance_trio_final',
     group: 'franchise',
-    era: '1050 YFS · Game 8',
+    era: '1050 YFS · Game 8 · v2',
     title: 'The Bitter Inheritance',
-    subtitle: 'Maren (Hearth-Kin Rogue) · Veshka (Coexister Scale-Kin) · Katja (Bohemian Rebel)',
-    notes: 'Post-Rot Valmark & United Cities — hand-crossbow & guild-key, barbed bronze marsh-glaive & wax-sealed treaty, iron-spiked war-flail.',
-    file: 'final/art/bitter_inheritance_trio_final.png',
+    subtitle: 'Maren (Hearth-Kin Rogue) · Veshka (Scale-Kin Hybrid) · Katja (Bohemian Rebel)',
+    notes: 'v2 surgical final: Maren scaled to ~4-foot mature adult Hearth-Kin stature aligned with Veshka\'s upper chest/collarbone.',
+    file: 'final/art/g8_bitter_inheritance_v2.png',
     img: 'assets/art/bitter_inheritance_trio_final.webp',
+    before: 'assets/archived_v1/bitter_inheritance_trio_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'storm_from_below_trio_final',
     group: 'franchise',
-    era: '1072 YFS · Game 9',
+    era: '1072 YFS · Game 9 · v2',
     title: 'The Storm From Below',
     subtitle: 'Astrid Snow-Vein (Frost-Born) · Sylva (Canopy-Alfar) · Skadi (Frostling)',
-    notes: 'Vardenmark Fjords & Frost-Crags — bearded battle-axe, yew longbow & iron-tipped arrow, frost-iron hunting spear & cold breath mist.',
-    file: 'final/art/storm_from_below_trio_final.png',
+    notes: 'v2 surgical final: Skadi scaled to diminutive arctic Frostling stature aligned with Astrid/Sylva\'s lower shoulder/collarbone.',
+    file: 'final/art/g9_storm_from_below_v2.png',
     img: 'assets/art/storm_from_below_trio_final.webp',
+    before: 'assets/archived_v1/storm_from_below_trio_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'monsoon_trio_final',
     group: 'franchise',
-    era: '1096 YFS · Game 10',
+    era: '1096 YFS · Game 10 · v2',
     title: 'The Monsoon Archipelago',
     subtitle: 'Meenakshi · Vyaghra · Beatriz',
-    notes: 'Strap-free final: floor silk drape, tattered hemp strips, and linen tail removed; Meenakshi chakram added; Beatriz arm fixed.',
-    file: 'final/art/monsoon_trio_final.png',
+    notes: 'v2 surgical final: Meenakshi\'s steel baghnakha (right hand) & razor-edged steel chakram (left hand) restored cleanly.',
+    file: 'final/art/g10_monsoon_archipelago_v2.png',
     img: 'assets/art/monsoon_trio_final.webp',
-    before: 'assets/before/monsoon_trio_final.webp',
+    before: 'assets/archived_v1/monsoon_trio_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'drifting_orchards_trio_final',
@@ -146,6 +155,7 @@ const FINAL_PLATES = [
     file: 'final/art/sulphur_trio_final.png',
     img: 'assets/art/sulphur_trio_final.webp',
     before: 'assets/before/sulphur_trio_final.webp',
+    beforeLabel: 'Archived Orig',
   },
   {
     id: 'iron_truce_trio_final',
@@ -160,12 +170,14 @@ const FINAL_PLATES = [
   {
     id: 'crimson_tear_trio_final',
     group: 'franchise',
-    era: '1210 YFS · Game 14',
+    era: '1210 YFS · Game 14 · v2',
     title: 'Under the Crimson Tear',
-    subtitle: 'Svetlana (Boyar-Scout) · Kael-Rha (Crag-Walker Shamaness) · Pippa (Rime-Tinker)',
-    notes: 'Khor Steppes & The Rent — early flintlock rifle, flanged bronze war-mace & shaman drum, steam-piston wrench-hammer & clockwork sphere.',
-    file: 'final/art/crimson_tear_trio_final.png',
+    subtitle: 'Svetlana (Boyar-Scout) · Kael-Rha (Beast-Clan Half-Breed) · Pippa (Rime-Tinker)',
+    notes: 'v2 surgical final: Pippa scaled to compact gremlin stature with living frost-olive skin & elongated outward-angled gremlin ears.',
+    file: 'final/art/g14_under_the_crimson_tear_v2.png',
     img: 'assets/art/crimson_tear_trio_final.webp',
+    before: 'assets/archived_v1/crimson_tear_trio_final.webp',
+    beforeLabel: 'Archived v1',
   },
   {
     id: 'seam_walkers_trio_final',
@@ -192,10 +204,172 @@ const FINAL_PLATES = [
     group: 'franchise',
     era: '1239–1242 YFS · Game 17 Finale',
     title: 'The Turning Wheel',
-    subtitle: 'Helena (Brass Wheel Artificer) · High-Lady Elenwe (Last Tide) · Ssarai (Free Delta Champion)',
+    subtitle: 'Helena (Brass Wheel Artificer) · High-Lady Elenwe (Last Tide) · Ssarai (Scale-Kin Hybrid)',
     notes: 'Continental Finale at the Pin-Ring Nexus — multi-barreled percussion revolver & ring blueprint, ancestral High-Alfar greatsword, gold-inlaid halberd-spear.',
     file: 'final/art/turning_wheel_trio_final.png',
     img: 'assets/art/turning_wheel_trio_final.webp',
+  },
+];
+
+const ARCHIVED_V1_PLATES = [
+  {
+    id: 'arch_v1_oecumene_trio',
+    era: 'Archived v1 · Desert Trio',
+    title: 'Desert Trio Lineup (v1)',
+    subtitle: 'Varya · Nefer-Sira · Vaelith',
+    notes: 'Pre-surgical v1: prior to Nefer-Sira terracotta-amber skin shift & Varya extended saber.',
+    file: 'final/art/oecumene_trio_final.png',
+    img: 'assets/archived_v1/oecumene_trio_final.webp',
+    before: 'assets/art/oecumene_trio_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v1_oecumene_camp',
+    era: 'Archived v1 · Desert Camp',
+    title: 'Evening Camp at the Panther Ruins (v1)',
+    subtitle: 'Varya · Nefer-Sira · Vaelith · Ghoul',
+    notes: 'Pre-surgical v1: prior to Nefer-Sira organic terracotta-amber skin fix.',
+    file: 'final/art/oecumene_camp_final.png',
+    img: 'assets/archived_v1/oecumene_camp_final.webp',
+    before: 'assets/art/oecumene_camp_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v1_oecumene_panther',
+    era: 'Archived v1 · Panther Ruins',
+    title: 'Panther-Sphinx Ruins Vignette (v1)',
+    subtitle: 'Varya · Vaelith · Nefer-Sira · Ghoul',
+    notes: 'Pre-surgical v1: prior to Nefer-Sira organic terracotta-amber skin fix.',
+    file: 'final/art/oecumene_panther_final.png',
+    img: 'assets/archived_v1/oecumene_panther_final.webp',
+    before: 'assets/art/oecumene_panther_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v1_bitter_inheritance',
+    era: 'Archived v1 · Game 8',
+    title: 'The Bitter Inheritance (v1)',
+    subtitle: 'Maren · Veshka · Katja',
+    notes: 'Pre-surgical v1: prior to scaling Maren down to ~4-foot Hearth-Kin halfling stature.',
+    file: 'final/art/bitter_inheritance_trio_final.png',
+    img: 'assets/archived_v1/bitter_inheritance_trio_final.webp',
+    before: 'assets/art/bitter_inheritance_trio_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v1_storm_from_below',
+    era: 'Archived v1 · Game 9',
+    title: 'The Storm From Below (v1)',
+    subtitle: 'Astrid · Sylva · Skadi',
+    notes: 'Pre-surgical v1: prior to scaling Skadi down to diminutive Frostling stature.',
+    file: 'final/art/storm_from_below_trio_final.png',
+    img: 'assets/archived_v1/storm_from_below_trio_final.webp',
+    before: 'assets/art/storm_from_below_trio_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v1_monsoon',
+    era: 'Archived v1 · Game 10',
+    title: 'The Monsoon Archipelago (v1)',
+    subtitle: 'Meenakshi · Vyaghra · Beatriz',
+    notes: 'Pre-surgical v1: prior to restoring Meenakshi\'s steel baghnakha & steel chakram.',
+    file: 'final/art/monsoon_trio_final.png',
+    img: 'assets/archived_v1/monsoon_trio_final.webp',
+    before: 'assets/art/monsoon_trio_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v1_crimson_tear',
+    era: 'Archived v1 · Game 14',
+    title: 'Under the Crimson Tear (v1)',
+    subtitle: 'Svetlana · Kael-Rha · Pippa',
+    notes: 'Pre-surgical v1: prior to Pippa\'s gremlin height drop, frost-olive skin clarity & elongated ears.',
+    file: 'final/art/crimson_tear_trio_final.png',
+    img: 'assets/archived_v1/crimson_tear_trio_final.webp',
+    before: 'assets/art/crimson_tear_trio_final.webp',
+    finalLabel: 'Archived v1',
+    beforeLabel: 'Current v2',
+  },
+];
+
+const ARCHIVED_V0_PLATES = [
+  {
+    id: 'arch_v0_oecumene_trio',
+    era: 'Original · Desert Trio',
+    title: 'Desert Trio Lineup (Pre-Strap Cleanup)',
+    subtitle: 'Varya · Nefer-Sira · Vaelith',
+    notes: 'Original pre-strap-removal version preserved in archive/images/2026-12-31/.',
+    file: 'archive/images/2026-12-31/oecumene_trio_v1.png',
+    img: 'assets/before/oecumene_trio_final.webp',
+    before: 'assets/art/oecumene_trio_final.webp',
+    finalLabel: 'Archived Orig',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v0_oecumene_camp',
+    era: 'Original · Desert Camp',
+    title: 'Evening Camp at the Panther Ruins (Pre-Strap Cleanup)',
+    subtitle: 'Varya · Nefer-Sira · Vaelith · Ghoul',
+    notes: 'Original pre-strap-removal version preserved in archive/images/2026-12-31/.',
+    file: 'archive/images/2026-12-31/oecumene_camp_v1.png',
+    img: 'assets/before/oecumene_camp_final.webp',
+    before: 'assets/art/oecumene_camp_final.webp',
+    finalLabel: 'Archived Orig',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v0_oecumene_panther',
+    era: 'Original · Panther Ruins',
+    title: 'Panther-Sphinx Ruins Vignette (Pre-Strap Cleanup)',
+    subtitle: 'Varya · Vaelith · Nefer-Sira · Ghoul',
+    notes: 'Original pre-strap-removal version preserved in archive/images/2026-12-31/.',
+    file: 'archive/images/2026-12-31/oecumene_panther_v1.png',
+    img: 'assets/before/oecumene_panther_final.webp',
+    before: 'assets/art/oecumene_panther_final.webp',
+    finalLabel: 'Archived Orig',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v0_salt_bleed',
+    era: 'Original · Game 1',
+    title: 'The Salt & The Bleed (Pre-Strap Cleanup)',
+    subtitle: 'Rhiannon · Giovanna Contarini · Aelwen',
+    notes: 'Original pre-strap-removal version preserved in archive/images/2026-12-31/.',
+    file: 'archive/images/2026-12-31/salt_bleed_trio_v1.png',
+    img: 'assets/before/salt_bleed_trio_final.webp',
+    before: 'assets/art/salt_bleed_trio_final.webp',
+    finalLabel: 'Archived Orig',
+    beforeLabel: 'Current Final',
+  },
+  {
+    id: 'arch_v0_monsoon',
+    era: 'Original · Game 10',
+    title: 'The Monsoon Archipelago (Pre-Strap Cleanup)',
+    subtitle: 'Meenakshi · Vyaghra · Beatriz',
+    notes: 'Original pre-strap-removal version preserved in archive/images/2026-12-31/.',
+    file: 'archive/images/2026-12-31/monsoon_trio_v1.png',
+    img: 'assets/before/monsoon_trio_final.webp',
+    before: 'assets/art/monsoon_trio_final.webp',
+    finalLabel: 'Archived Orig',
+    beforeLabel: 'Current v2',
+  },
+  {
+    id: 'arch_v0_sulphur',
+    era: 'Original · Game 12',
+    title: 'The Sulphur Apocalypse (Pre-Strap Cleanup)',
+    subtitle: 'Ignatia · Countess Ilona · Chiara',
+    notes: 'Original pre-strap-removal version preserved in archive/images/2026-12-31/.',
+    file: 'archive/images/2026-12-31/sulphur_trio_v1.png',
+    img: 'assets/before/sulphur_trio_final.webp',
+    before: 'assets/art/sulphur_trio_final.webp',
+    finalLabel: 'Archived Orig',
+    beforeLabel: 'Current Final',
   },
 ];
 
@@ -233,17 +407,17 @@ function updateLightbox() {
   const hasBefore = Boolean(item.before);
   lbModeFinal.style.display = hasBefore ? '' : 'none';
   lbModeBefore.style.display = hasBefore ? '' : 'none';
+  lbModeFinal.textContent = item.finalLabel || 'Final (Current)';
+  lbModeBefore.textContent = item.beforeLabel || 'Archived Before';
   const showBefore = hasBefore && lbMode === 'before';
   const src = showBefore ? item.before : item.img;
   lbImg.src = src;
   lbTitle.textContent = item.title;
   lbSub.textContent = item.subtitle || item.cat || item.tag || '';
   lbNotes.textContent = showBefore
-    ? 'Archived 2026-12-31 version (prior to strap/skirt removal).'
+    ? `Comparison view (${item.beforeLabel || 'Archived Before'})`
     : (item.notes || `${lbIndex + 1} / ${lbItems.length}`);
-  lbFile.textContent = showBefore
-    ? `archive/images/2026-12-31/${item.id.replace('_final', '_v1')}.png`
-    : item.file;
+  lbFile.textContent = showBefore ? src : item.file;
   lbOpenRaw.href = src;
   lbModeFinal.classList.toggle('active', !showBefore);
   lbModeBefore.classList.toggle('active', showBefore);
@@ -278,25 +452,94 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- Final Art ---------- */
+function makeArtCard(p, list, idx) {
+  const card = document.createElement('article');
+  card.className = 'art-card';
+  card.innerHTML = `
+    <div class="art-thumb-wrap">
+      <img src="${p.img}" alt="${p.title}" loading="lazy" />
+      <span class="art-era-tag">${p.era}</span>
+    </div>
+    <div class="art-meta">
+      <h3>${p.title}</h3>
+      <p class="art-cast">${p.subtitle}</p>
+      <div class="mono">${p.file}</div>
+    </div>
+  `;
+  card.addEventListener('click', () => openLightbox(list, idx));
+  return card;
+}
+
 function renderFinalArt() {
   const gDesert = document.getElementById('grid-desert');
   const gFranchise = document.getElementById('grid-franchise');
   FINAL_PLATES.forEach((p, idx) => {
-    const card = document.createElement('article');
-    card.className = 'art-card';
-    card.innerHTML = `
-      <div class="art-thumb-wrap">
-        <img src="${p.img}" alt="${p.title}" loading="lazy" />
-        <span class="art-era-tag">${p.era}</span>
-      </div>
-      <div class="art-meta">
-        <h3>${p.title}</h3>
-        <p class="art-cast">${p.subtitle}</p>
-        <div class="mono">${p.file}</div>
-      </div>
-    `;
-    card.addEventListener('click', () => openLightbox(FINAL_PLATES, idx));
+    const card = makeArtCard(p, FINAL_PLATES, idx);
     (p.group === 'desert' ? gDesert : gFranchise).appendChild(card);
+  });
+}
+
+/* ---------- Archived Finals ---------- */
+function renderArchived() {
+  const gV1 = document.getElementById('grid-archived-v1');
+  const gV0 = document.getElementById('grid-archived-v0');
+  ARCHIVED_V1_PLATES.forEach((p, idx) => {
+    gV1.appendChild(makeArtCard(p, ARCHIVED_V1_PLATES, idx));
+  });
+  ARCHIVED_V0_PLATES.forEach((p, idx) => {
+    gV0.appendChild(makeArtCard(p, ARCHIVED_V0_PLATES, idx));
+  });
+}
+
+/* ---------- Master Collage ---------- */
+function initCollage() {
+  const stage = document.getElementById('collage-stage');
+  const img = document.getElementById('collage-img');
+  const caption = document.getElementById('collage-caption');
+  const zoomBtn = document.getElementById('collage-zoom-btn');
+  const openRaw = document.getElementById('collage-open-raw');
+  const dlBtn = document.getElementById('collage-download');
+
+  const COLLAGES = {
+    v2: {
+      preview: 'assets/collage/master_sheet_v2_preview.webp',
+      raw: 'assets/collage/master_sheet_v2_full.jpg',
+      dlName: 'The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v2.jpg',
+      rawLabel: 'Open Full 5340×4700 ↗',
+      dlLabel: 'Download JPG ↓',
+      caption: '5340 × 4700 px (25.1 MP) · v2 Surgical Master (all 7 surgical fixes + 4 lore tags) · Click image to toggle zoom',
+    },
+    v1: {
+      preview: 'assets/collage/master_sheet_v1_preview.webp',
+      raw: 'assets/collage/master_sheet_v1_preview.webp',
+      dlName: 'The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v1.webp',
+      rawLabel: 'Open v1 Preview ↗',
+      dlLabel: 'Download v1 ↓',
+      caption: 'Archived v1 Master Sheet (pre-surgical pass) · Switch back to v2 for the current surgical master',
+    },
+  };
+
+  function toggleZoom() {
+    const zoomed = stage.classList.toggle('zoomed');
+    zoomBtn.textContent = zoomed ? 'Fit Width' : 'Zoom 100%';
+  }
+
+  zoomBtn.addEventListener('click', toggleZoom);
+  stage.addEventListener('click', toggleZoom);
+
+  document.querySelectorAll('#collage-version-bar .filter-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#collage-version-bar .filter-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cfg = COLLAGES[btn.dataset.collage];
+      img.src = cfg.preview;
+      openRaw.href = cfg.raw;
+      openRaw.textContent = cfg.rawLabel;
+      dlBtn.href = cfg.raw;
+      dlBtn.download = cfg.dlName;
+      dlBtn.textContent = cfg.dlLabel;
+      caption.textContent = cfg.caption;
+    });
   });
 }
 
@@ -412,6 +655,8 @@ function initRefFilters() {
 
 /* ---------- Boot ---------- */
 renderFinalArt();
+renderArchived();
+initCollage();
 fetch('data/gallery.json')
   .then(r => r.json())
   .then(data => {

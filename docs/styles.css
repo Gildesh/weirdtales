@@ -159,6 +159,44 @@ code {
 }
 .badge-final { background: var(--sage-soft); color: #95d5aa; border: 1px solid rgba(149, 213, 170, 0.25); }
 .badge-gold { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(214, 169, 84, 0.28); }
+.badge-archive { background: rgba(180, 128, 84, 0.16); color: #e2b07e; border: 1px solid rgba(226, 176, 126, 0.28); }
+
+/* Master Collage View */
+.collage-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.collage-stage {
+  background: #080706;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 12px;
+  overflow: auto;
+  max-height: calc(100vh - 210px);
+  text-align: center;
+  cursor: zoom-in;
+}
+
+.collage-stage img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+.collage-stage.zoomed {
+  cursor: zoom-out;
+  text-align: left;
+}
+
+.collage-stage.zoomed img {
+  width: 2670px;
+  max-width: none;
+}
 
 /* Filter pills & search */
 .filter-bar { display: flex; gap: 6px; flex-wrap: wrap; }
