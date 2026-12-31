@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THE OECUMENE — Final Showcase &amp; Canon Archive</title>
+  <title>THE OECUMENE — Art &amp; Reference Board</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -14,39 +14,26 @@
     <div class="topbar-inner">
       <div class="brand">
         <h1>THE OECUMENE</h1>
-        <span class="brand-sub">Final Deliverables Portal</span>
+        <span class="brand-sub">Art &amp; Reference Board</span>
       </div>
       <nav class="nav-tabs" aria-label="Primary sections">
-        <button class="nav-btn active" data-view="art">Final Art <span class="nav-count">6</span></button>
-        <button class="nav-btn" data-view="maps">4K Atlas <span class="nav-count">3</span></button>
-        <button class="nav-btn" data-view="canon">Canon Bible <span class="nav-count">6</span></button>
-        <button class="nav-btn" data-view="repo">Repo Guide</button>
+        <button class="nav-btn active" data-view="final">Final Art <span class="nav-count">6</span></button>
+        <button class="nav-btn" data-view="created">All Created Here <span class="nav-count">28</span></button>
+        <button class="nav-btn" data-view="refs">References <span class="nav-count">55</span></button>
       </nav>
     </div>
   </header>
 
   <main class="main">
-    <!-- ART VIEW -->
-    <section id="view-art" class="view active">
-      <div class="hero-strip">
-        <div>
-          <h2>Finalized Widescreen Heroine Plates (Strap-Free Pass — 2026-12-31)</h2>
-          <p>Only the 6 finalized widescreen plates are shown here. All hanging straps, dangling loincloth tails, back capes, and long skirts were cleaned into fitted high-cut micro-brief bottoms. Click any plate to inspect full-size or toggle the archived Before/After view.</p>
-        </div>
-        <div class="stat-row">
-          <div class="stat-pill"><strong>6</strong><span>Final Plates</span></div>
-          <div class="stat-pill"><strong>3</strong><span>4K Maps</span></div>
-          <div class="stat-pill"><strong>v1.7</strong><span>Locked Canon</span></div>
-        </div>
-      </div>
-
+    <!-- FINAL ART VIEW -->
+    <section id="view-final" class="view active">
       <div class="art-group">
         <div class="section-head">
           <div>
-            <h2>Desert Trio — Varya, Nefer-Sira &amp; Vaelith</h2>
-            <p>Southern desert companion ensemble (G3 finalized pass · 16:9 · 1280×720)</p>
+            <h2>Desert Trio — Final Strap-Free Plates</h2>
+            <p>Varya, Nefer-Sira &amp; Vaelith · Click any image for fullscreen + Before/After toggle</p>
           </div>
-          <span class="badge badge-final">Final · Strap-Free</span>
+          <span class="badge badge-final">Final · 3 Plates</span>
         </div>
         <div class="art-grid" id="grid-desert"></div>
       </div>
@@ -54,144 +41,57 @@
       <div class="art-group">
         <div class="section-head">
           <div>
-            <h2>Franchise Heroine Lineups — Three Games Across the 300-Year Spine</h2>
-            <p>942 YFS → 1096 YFS → 1150 YFS pulp sword-and-sorcery ensembles (G4 finalized pass · 16:9 · 1280×720)</p>
+            <h2>Three-Game Heroine Lineups — Final Strap-Free Plates</h2>
+            <p>The Salt &amp; The Bleed · The Monsoon Archipelago · The Sulphur Apocalypse</p>
           </div>
-          <span class="badge badge-final">Final · Strap-Free</span>
+          <span class="badge badge-final">Final · 3 Plates</span>
         </div>
         <div class="art-grid" id="grid-franchise"></div>
       </div>
     </section>
 
-    <!-- 4K MAPS VIEW -->
-    <section id="view-maps" class="view">
+    <!-- ALL GENERATED ART CREATED HERE -->
+    <section id="view-created" class="view">
       <div class="section-head">
         <div>
-          <h2>True 4K Cartography Studio (3840 × 2160)</h2>
-          <p>Scroll to zoom toward cursor, drag to pan, or jump straight to native 100% 4K resolution.</p>
+          <h2>All Art Created Here (Earlier &amp; Solo Passes)</h2>
+          <p>G3 solo character plates, G2c tests, and G2 early tests — all preserved in one visual board</p>
         </div>
-        <span class="badge badge-gold">3840 × 2160 Verified</span>
-      </div>
-
-      <div class="map-selector" id="map-selector"></div>
-
-      <div class="map-studio" id="map-studio">
-        <div class="map-toolbar">
-          <div class="map-toolbar-left">
-            <strong id="map-active-title">Select a map</strong>
-            <span id="map-active-meta" style="font-size:0.8rem;color:var(--text-muted)"></span>
-          </div>
-          <div class="map-toolbar-right">
-            <button class="btn" id="btn-zoom-out" title="Zoom out">−</button>
-            <span class="zoom-readout" id="zoom-readout">100%</span>
-            <button class="btn" id="btn-zoom-in" title="Zoom in">+</button>
-            <button class="btn" id="btn-zoom-fit">Fit</button>
-            <button class="btn" id="btn-zoom-100">100% (4K)</button>
-            <a class="btn" id="btn-open-map" target="_blank" rel="noopener">Open Image ↗</a>
-          </div>
-        </div>
-        <div class="map-viewport" id="map-viewport">
-          <img id="map-img" alt="4K Map" draggable="false" />
-          <div class="map-hint">Mouse wheel to zoom · Drag to pan · Double-click to zoom in</div>
+        <div class="filter-bar" id="created-filters">
+          <button class="filter-pill active" data-batch="all">All (28)</button>
+          <button class="filter-pill" data-batch="g3_solos">G3 Solos (12)</button>
+          <button class="filter-pill" data-batch="g2c">G2c (8)</button>
+          <button class="filter-pill" data-batch="g2">G2 (8)</button>
         </div>
       </div>
-
-      <div class="map-note">
-        <strong>Note on excluded atlas files:</strong> <code>ocumene/the_oecumene_atlas_v3_1_4k.png</code> and <code>ocumene/the_oecumene_atlas_v4_4k.png</code> are misnamed <strong>512×288 thumbnails</strong>, not 4K renders, so they are intentionally excluded from this final 4K studio.
-      </div>
+      <div id="created-container"></div>
     </section>
 
-    <!-- CANON BIBLE VIEW -->
-    <section id="view-canon" class="view">
-      <div class="section-head">
-        <div>
-          <h2>The Interconnected Canon Bible (v1.7 FINAL)</h2>
-          <p>All 6 locked Mainland Bedrock documents parsed cleanly with full tables, headings, and live cross-document search.</p>
-        </div>
-        <span class="badge badge-final">Mainland Bedrock Locked</span>
-      </div>
-
-      <div class="canon-top">
-        <div class="doc-pills" id="doc-pills"></div>
-        <div class="search-box">
-          <input type="search" id="canon-search" placeholder="Search all 6 canon docs (e.g., Azrac, Vey, Titan-Blood, Wael)..." />
-        </div>
-      </div>
-
-      <div class="search-results" id="search-results"></div>
-
-      <div class="canon-layout">
-        <aside class="toc-panel">
-          <h4>Sections</h4>
-          <ul class="toc-list" id="toc-list"></ul>
-        </aside>
-        <article class="doc-body">
-          <div class="doc-header-bar">
-            <div>
-              <h2 id="doc-title">Loading canon...</h2>
-              <p id="doc-summary"></p>
-            </div>
-            <span class="badge badge-gold" id="doc-stats"></span>
+    <!-- REFERENCES VIEW -->
+    <section id="view-refs" class="view">
+      <div class="art-group">
+        <div class="section-head">
+          <div>
+            <h2>Core Art References (<code>art/reference/</code>)</h2>
+            <p>Direct race &amp; rendering anchors used during generation</p>
           </div>
-          <div class="doc-content" id="doc-content"></div>
-        </article>
-      </div>
-    </section>
-
-    <!-- REPO GUIDE VIEW -->
-    <section id="view-repo" class="view">
-      <div class="section-head">
-        <div>
-          <h2>Repository Map — What Is Final vs. Archived / Test</h2>
-          <p>Clear separation so nothing gets mixed up again between locked deliverables and iterative work-in-progress files.</p>
+          <span class="badge badge-gold">2 Core Refs</span>
         </div>
-        <span class="badge badge-gold">Single Source of Truth</span>
+        <div class="ref-grid ref-grid-core" id="grid-core-refs"></div>
       </div>
 
-      <div class="repo-grid">
-        <div class="repo-card">
-          <span class="badge badge-final">Final Deliverables</span>
-          <h3><code>final/</code> &amp; <code>docs/</code></h3>
-          <ul>
-            <li><code>final/art/</code> — The 6 finalized strap-free widescreen PNG plates.</li>
-            <li><code>final/canon/</code> — Mirrors of all 6 locked <code>v1.7 FINAL</code> Word docs.</li>
-            <li><code>final/MANIFEST.md</code> — Plain-text checklist of every final file.</li>
-            <li><code>docs/</code> — This live GitHub Pages web showcase (4K WebP maps, final plates, searchable canon JSON).</li>
-          </ul>
+      <div class="art-group">
+        <div class="section-head">
+          <div>
+            <h2>Artchart Moodboard (<code>artchart/</code>)</h2>
+            <p>53 collected anatomy, lighting, atmosphere, drow &amp; creature references</p>
+          </div>
+          <div class="ref-controls">
+            <input type="search" id="ref-search" class="ref-search" placeholder="Filter by name (e.g. drow, cave, thigh, demon)..." />
+          </div>
         </div>
-
-        <div class="repo-card">
-          <span class="badge badge-final">Locked Canon Source</span>
-          <h3><code>ocumene/</code></h3>
-          <ul>
-            <li><code>01A</code>–<code>05</code> <code>.docx</code> — Master v1.7 FINAL worldbuilding bible (43,483 words).</li>
-            <li><code>the_salt_and_the_bleed_theater_v5_1_4k.png</code> — True 4K (<code>3840×2160</code>).</li>
-            <li><code>the_oecumene_subterranean_multilayer_v5_1_4k.png</code> — True 4K (<code>3840×2160</code>).</li>
-            <li><code>monsoon_archipelago_g10_v3_4k.png</code> — True 4K (<code>3840×2160</code>).</li>
-            <li><em>Caution:</em> <code>atlas_v3_1_4k.png</code> &amp; <code>atlas_v4_4k.png</code> are 512×288 thumbnails.</li>
-          </ul>
-        </div>
-
-        <div class="repo-card">
-          <span class="badge badge-warn">Not Final — Historical / Tests</span>
-          <h3><code>art/tests/</code>, <code>artchart/</code> &amp; Root Drafts</h3>
-          <ul>
-            <li><code>art/tests/g2/</code> &amp; <code>art/tests/g2c/</code> — Earlier style &amp; 6-hero bake-offs.</li>
-            <li><code>art/tests/g3/*_v2..v4.png</code> — Older solo variants left beside revised <code>v1</code> solos.</li>
-            <li><code>art/reference/</code> &amp; <code>artchart/</code> — 55 moodboard / anatomy / lighting input references.</li>
-            <li><code>Saga_Heroine_Proposal_v0.1.md</code> &amp; <code>Style_Test_Kit_v0.1.md</code> — Unapproved early drafts.</li>
-          </ul>
-        </div>
-
-        <div class="repo-card">
-          <span class="badge badge-gold">Preserved History</span>
-          <h3><code>archive/images/</code></h3>
-          <ul>
-            <li><code>archive/images/2026-12-19/</code> — Pre-revision solo plates (3 PNGs).</li>
-            <li><code>archive/images/2026-12-20/</code> — Prior camp &amp; panther passes (6 PNGs).</li>
-            <li><code>archive/images/2026-12-31/</code> — Pre-strap-removal originals of all 6 finalized plates (accessible via the Before/After toggle in the Art Lightbox).</li>
-          </ul>
-        </div>
+        <div class="filter-bar" id="ref-filters" style="margin-bottom:18px"></div>
+        <div class="masonry-grid" id="grid-artchart"></div>
       </div>
     </section>
   </main>
@@ -204,20 +104,20 @@
         <p id="lb-subtitle"></p>
       </div>
       <div class="lb-controls">
-        <button class="btn active" id="lb-mode-final">Final (Strap-Free)</button>
-        <button class="btn" id="lb-mode-before">Archived Before</button>
+        <button class="btn active" id="lb-mode-final" style="display:none">Final (Strap-Free)</button>
+        <button class="btn" id="lb-mode-before" style="display:none">Archived Before</button>
         <a class="btn" id="lb-open-raw" target="_blank" rel="noopener">Open Full ↗</a>
         <button class="btn" id="lb-close">Close (Esc)</button>
       </div>
     </div>
     <div class="lb-stage">
-      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous plate">‹</button>
-      <img id="lb-img" alt="Final plate" />
-      <button class="lb-nav lb-next" id="lb-next" aria-label="Next plate">›</button>
+      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous">‹</button>
+      <img id="lb-img" alt="Preview" />
+      <button class="lb-nav lb-next" id="lb-next" aria-label="Next">›</button>
     </div>
     <div class="lb-foot">
       <span id="lb-notes"></span>
-      <span id="lb-file" style="font-family:var(--font-mono);font-size:0.76rem"></span>
+      <span id="lb-file" class="mono"></span>
     </div>
   </div>
 
