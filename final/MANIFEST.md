@@ -3,17 +3,21 @@
 This folder contains **only finalized deliverables** so there is zero ambiguity between canon/final outputs and work-in-progress tests.
 
 ## 1. Final Art Plates (`final/art/`)
-All 10 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean fitted high-cut / micro-brief bottoms and zero hanging straps, drapes, or skirts (prior versions preserved in `archive/images/2026-12-31/`):
+All 14 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean fitted high-cut / micro-brief bottoms and zero hanging straps, drapes, or skirts (prior versions preserved in `archive/images/2026-12-31/`):
 
 **Desert Trio:**
 - `final/art/oecumene_trio_final.png` — Desert Trio lineup (Varya, Nefer-Sira, Vaelith)
 - `final/art/oecumene_camp_final.png` — Desert Trio evening campfire candid
 - `final/art/oecumene_panther_final.png` — Desert Trio daylight panther-sphinx ruins
 
-**Franchise Heroine Lineups (7 Games):**
+**Franchise Heroine Lineups (11 Games):**
 - `final/art/salt_bleed_trio_final.png` — *The Salt & The Bleed* (942 YFS, Game 1 — Rhiannon, Giovanna, Aelwen)
+- `final/art/abbey_blinded_lens_trio_final.png` — *The Abbey of the Blinded Lens* (950 YFS, Game 3 — Irini, Milena, Zora)
 - `final/art/choked_siphon_trio_final.png` — *The Choked Siphon* (975 YFS, Game 4 — Lady Calanthe, Nerissa, Caterina)
+- `final/art/lead_road_wave_trio_final.png` — *The Lead Road Under the Wave* (986 YFS, Game 5 — Inés, Britta, Kassandra)
+- `final/art/third_rot_tide_trio_final.png` — *The Third Rot-Tide* (1012 YFS, Game 6 — Sigrid, Talia, Shirin)
 - `final/art/southern_wall_trio_final.png` — *The Southern Wall* (1015 YFS, Game 7 — Nandi, Makena, Sera-Vel)
+- `final/art/bitter_inheritance_trio_final.png` — *The Bitter Inheritance* (1050 YFS, Game 8 — Maren, Veshka, Katja)
 - `final/art/storm_from_below_trio_final.png` — *The Storm From Below* (1072 YFS, Game 9 — Astrid, Sylva, Skadi)
 - `final/art/monsoon_trio_final.png` — *The Monsoon Archipelago* (1096 YFS, Game 10 — Meenakshi, Vyaghra, Beatriz)
 - `final/art/drifting_orchards_trio_final.png` — *Beyond the Drifting Orchards* (1112 YFS, Game 11 — Solange, Citlali, Kiona)

@@ -141,3 +141,14 @@ Generated in `16:9` (1280×720) with the strap-free fitted micro-brief standard,
 - `final/art/southern_wall_trio_final.png` (`southern_wall_trio_v1.png`) — Game 7 *The Southern Wall* (1015 YFS): Nandi, Makena, Sera-Vel
 - `final/art/storm_from_below_trio_final.png` (`storm_from_below_trio_v1.png`) — Game 9 *The Storm From Below* (1072 YFS): Astrid Snow-Vein, Sylva, Skadi
 - `final/art/drifting_orchards_trio_final.png` (`drifting_orchards_trio_v1.png`) — Game 11 *Beyond the Drifting Orchards* (1112 YFS): Solange, Citlali, Kiona
+
+---
+
+## Batch 3 — 4 additional game lineups (2026-12-31)
+
+Generated in `16:9` (1280×720) with the strap-free fitted micro-brief standard, strict two-arm anatomy, organic skin, and all specified weapons/props verified (pass-1 drafts archived in `archive/images/2026-12-31/batch3_pass1/`):
+
+- `final/art/abbey_blinded_lens_trio_final.png` (`abbey_blinded_lens_trio_v1.png`) — Game 3 *The Abbey of the Blinded Lens* (950 YFS): Irini, Milena, Zora
+- `final/art/lead_road_wave_trio_final.png` (`lead_road_wave_trio_v1.png`) — Game 5 *The Lead Road Under the Wave* (986 YFS): Inés, Britta, Kassandra
+- `final/art/third_rot_tide_trio_final.png` (`third_rot_tide_trio_v1.png`) — Game 6 *The Third Rot-Tide* (1012 YFS): Sigrid, Talia, Shirin
+- `final/art/bitter_inheritance_trio_final.png` (`bitter_inheritance_trio_v1.png`) — Game 8 *The Bitter Inheritance* (1050 YFS): Maren, Veshka, Katja
