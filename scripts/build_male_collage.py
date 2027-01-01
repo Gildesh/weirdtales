@@ -27,16 +27,40 @@ MALE_PLATES = [
         'final/art/male/g2_glass_astrolabe_male_final.png',
     ),
     (
+        '950 YFS · GAME 3',
+        'The Abbey of the Blinded Lens',
+        'Father Konstantinos · Boyar Radovan · Auditor Guillaume',
+        'final/art/male/g3_abbey_blinded_lens_male_final.png',
+    ),
+    (
         '975 YFS · GAME 4',
         'The Choked Siphon',
         'Lord-Guard Thalor · Krax-Voss (Pureblood Scale-Kin) · Master Lorenzo',
-        'final/art/male/g4_choked_siphon_male_final.png',
+        'final/art/male/g4_male_choked_siphon_v2.png',
+    ),
+    (
+        '986 YFS · GAME 5',
+        'The Lead Road Under the Wave',
+        'Don Rodrigo · Thane-Sapper Korin (Delver) · Pipkin (Chalk-Folk)',
+        'final/art/male/g5_lead_road_wave_male_final.png',
+    ),
+    (
+        '1012 YFS · GAME 6',
+        'The Third Rot-Tide',
+        'Captain Janek · Xol-Tarek (High Saurian) · Ulric the Horn-Sworn',
+        'final/art/male/g6_third_rot_tide_male_final.png',
     ),
     (
         '1015 YFS · GAME 7',
         'The Southern Wall',
         'Cetshwayo · Saif al-Din · Kaelen-Vorr (Syron Sentinel)',
         'final/art/male/g7_southern_wall_male_final.png',
+    ),
+    (
+        '1050 YFS · GAME 8',
+        'The Bitter Inheritance',
+        'Willem (Hearth-Kin) · Brother-Deserter Konrad · Master Ezra',
+        'final/art/male/g8_bitter_inheritance_male_final.png',
     ),
     (
         '1072 YFS · GAME 9',
