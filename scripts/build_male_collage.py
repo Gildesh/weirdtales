@@ -86,6 +86,36 @@ MALE_PLATES = [
         'Inquisitor-Exorcist Matthieu · Asterios (Vey Minotaur) · Bahram',
         'final/art/male/g12_sulphur_male_final.png',
     ),
+    (
+        '1160 YFS · GAME 13',
+        'The Iron Truce',
+        'Lord Vladislav (Cruor-Lord) · Turgut of Kar-Kyr · Arch-Optician Photios',
+        'final/art/male/g13_iron_truce_male_final.png',
+    ),
+    (
+        '1210 YFS · GAME 14',
+        'Under the Crimson Tear',
+        'Batu (Felt-Steppe) · Ghor-Kaan (Caprine Beastman) · Torstein (Glacier-Whaler)',
+        'final/art/male/g14_crimson_tear_male_final.png',
+    ),
+    (
+        '1222 YFS · GAME 15',
+        'The Seam-Walkers',
+        'Aldric the Iron-Dead · Baruch (Ledger-Gnawer) · Caelum (Blind Fell-Alfar)',
+        'final/art/male/g15_seam_walkers_male_final.png',
+    ),
+    (
+        '1232 YFS · GAME 16',
+        'The Red Bastion',
+        'Ibn-Zayd · Sot-Vek (High Saurian Archivist) · Gideon (Frontier Gunsmith)',
+        'final/art/male/g16_red_bastion_male_final.png',
+    ),
+    (
+        '1239–1242 YFS · GAME 17 FINALE',
+        'The Turning Wheel',
+        'Master-Artificer Dain (Delver) · Sir Malphas (Tiefling) · Elder-Keeper Albrecht',
+        'final/art/male/g17_turning_wheel_male_final.png',
+    ),
 ]
 
 TILE_W, TILE_H = 1280, 720
@@ -144,13 +174,20 @@ def main():
     f_cast = font('segoeui.ttf', 22)
 
     y = MARGIN
-    title_text = f'THE OECUMENE  —  MALE TRIO MASTER COLLAGE ({n} PLATES)'
+    title_text = (
+        f'THE OECUMENE  —  COMPLETE MALE TRIO MASTER COLLAGE ({n} PLATES)'
+        if n >= 17
+        else f'THE OECUMENE  —  MALE TRIO MASTER COLLAGE ({n} PLATES)'
+    )
     bb1 = draw.textbbox((0, 0), title_text, font=f_h1)
     draw.text(((canvas_w - (bb1[2] - bb1[0])) // 2, y + 14), title_text, font=f_h1, fill=GOLD)
 
     sub_text = (
         f'{n} Full-Resolution Widescreen Oil Paintings (1280×720 each)  ·  '
-        f'Living Incremental Master Sheet (Chronological Order)'
+        f'Complete 300-Year Constellation (Games 1–17  ·  942–1242 YFS)'
+        if n >= 17
+        else f'{n} Full-Resolution Widescreen Oil Paintings (1280×720 each)  ·  '
+             f'Living Incremental Master Sheet (Chronological Order)'
     )
     bb2 = draw.textbbox((0, 0), sub_text, font=f_h2)
     draw.text(((canvas_w - (bb2[2] - bb2[0])) // 2, y + 98), sub_text, font=f_h2, fill=MUTED)

@@ -33,7 +33,7 @@ All 19 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean 
 - `final/The_Oecumene_Complete_Final_Art_Master_Sheet_19_Pl_v2.jpg` — Archived `v2` Master Sheet (Terracotta-Amber Azrac alternate)
 - `final/oecumene_all_19_master_sheet.png` — Archived `v1` lossless PNG Master Sheet (pre-surgical pass)
 
-**Male Trio Lineups — Batches 1–3 (`final/art/male/` — 12 Plates, Games 1–12 Complete):**
+**Male Trio Lineups — Complete 17-Game Constellation (`final/art/male/` — Games 1–17):**
 - `final/art/male/g1_salt_bleed_male_final.png` — Game 1 *The Salt & The Bleed* (942 YFS — Brother Odo, Maelgwyn ap-Carrow, Warden-Serjeant Dietrich)
 - `final/art/male/g2_glass_astrolabe_male_final.png` — Game 2 *The Glass Astrolabe* (942 YFS — Reinhart, Tariq ibn-Qamar, Nikephoros)
 - `final/art/male/g3_abbey_blinded_lens_male_final.png` — Game 3 *The Abbey of the Blinded Lens* (950 YFS — Father Konstantinos, Boyar Radovan, Auditor Guillaume)
@@ -46,7 +46,12 @@ All 19 widescreen (`16:9`, 1280×720) plates finalized on 2026-12-31 with clean 
 - `final/art/male/g10_monsoon_male_final.png` — Game 10 *The Monsoon Archipelago* (1096 YFS — Captain Arulmozhi, Hakim Rashid, Roderick)
 - `final/art/male/g11_drifting_orchards_male_final.png` — Game 11 *Beyond the Drifting Orchards* (1112 YFS — Captain Yusuf, Tezcatl (Jaguar-Order), Chayton)
 - `final/art/male/g12_sulphur_male_final.png` — Game 12 *The Sulphur Apocalypse* (1150 YFS — Inquisitor-Exorcist Matthieu, Asterios of the Black Labyrinth, Bahram)
-- `final/The_Oecumene_Male_Master_Sheet.jpg` — Living incremental Male Master Collage (`5340×2872 px`, 12 plates in 4×3 grid, rebuilt via `python scripts/build_male_collage.py`)
+- `final/art/male/g13_iron_truce_male_final.png` — Game 13 *The Iron Truce* (1160 YFS — Lord Vladislav, Turgut of Kar-Kyr, Arch-Optician Photios)
+- `final/art/male/g14_crimson_tear_male_final.png` — Game 14 *Under the Crimson Tear* (1210 YFS — Batu, Ghor-Kaan (Caprine Beastman), Torstein)
+- `final/art/male/g15_seam_walkers_male_final.png` — Game 15 *The Seam-Walkers* (1222 YFS — Aldric the Iron-Dead, Baruch, Caelum (Blind Fell-Alfar))
+- `final/art/male/g16_red_bastion_male_final.png` — Game 16 *The Red Bastion* (1232 YFS — Ibn-Zayd, Sot-Vek (High Saurian Archivist), Gideon)
+- `final/art/male/g17_turning_wheel_male_final.png` — Game 17 *The Turning Wheel* (1239–1242 YFS Finale — Master-Artificer Dain (Delver), Sir Malphas (Tiefling), Elder-Keeper Albrecht)
+- `final/The_Oecumene_Male_Master_Sheet.jpg` — Complete 17-Game Male Trio Master Collage (`5340×4584 px`, `10.16 MB`, rebuilt via `python scripts/build_male_collage.py`)
 
 ## 2. Locked Canon Bible (`final/canon/` — mirrored from `ocumene/`)
 All 6 documents locked at **v1.7 FINAL — Mainland Bedrock Complete**:
